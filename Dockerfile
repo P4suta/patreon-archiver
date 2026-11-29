@@ -90,7 +90,7 @@ CMD []
 #   docker build --target dev -t patreon-archiver:dev .
 FROM runtime AS dev
 
-ARG LEFTHOOK_VERSION=2.2.2
+ARG LEFTHOOK_VERSION=2.2.4
 ARG TYPOS_VERSION=1.52.2
 ARG HADOLINT_VERSION=2.15.1
 
